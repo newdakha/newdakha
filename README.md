@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://newdakha.github.io)">
+  <a href="newdakha.github.io">
     <img src="https://cdn.yuna0x0.com/yuna/img/72408310_p5.webp" alt="Banner" width="50%">
   </a>
 </p>
@@ -7,7 +7,7 @@
 <h1 align="center">hi, i'm <a href="https://github.com/newdakha">newdakha</a> !</h1>
 
 <p align="center">
-  <a href="https://github.com/newdakha">
+  <a href="newdakha.github.io">
     <img src="https://adriansblinkiecollection.neocities.org/x30.gif" alt="newdakha">
   </a>
 </p>
