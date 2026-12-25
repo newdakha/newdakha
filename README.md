@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">hi, i'm <a href="https://github.com/newdakha">newdakha</a>!</h1>
+<h1 align="center">hi, i'm <a href="https://github.com/newdakha">newdakha</a> !</h1>
 
 <p align="center">
   <a href="https://github.com/newdakha">
