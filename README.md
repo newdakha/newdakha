@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://osu.ppy.sh/users/40893415">osu! &larr;</a>
+  <a href="https://osu.ppy.sh/users/40893415">Osu &larr;</a>
   <a href="mailto:newdakha@gmail.com">Mail Me</a>
   <a href="https://discord.gg/9Ap242Z4UR">&rarr; Discord</a>
 </p>
