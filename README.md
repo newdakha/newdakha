@@ -28,8 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://octo-ring.com/p/newdakha/prev">&larr;</a>
-  <a href="https://octo-ring.com">Octo Ring</a>
-  <a href="https://octo-ring.com/p/newdakha/random">🎲</a>
-  <a href="https://octo-ring.com/p/newdakha/next">&rarr;</a>
+  <a href="#">&larr;</a>
+  <a href="mailto:newdakha@gmail.com">Mail Me</a>
+  <a href="#">&rarr;</a>
 </p>
