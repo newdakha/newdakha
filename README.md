@@ -30,5 +30,5 @@
 <p align="center">
   <a href="#">&larr;</a>
   <a href="mailto:newdakha@gmail.com">Mail Me</a>
-  <a href="#">&rarr;</a>
+  <a href="https://discord.gg/9Ap242Z4UR">&rarr; Discord</a>
 </p>
