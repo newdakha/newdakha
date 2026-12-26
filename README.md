@@ -7,11 +7,9 @@
 <h1 align="center">hi, i'm <a href="https://newdakha.github.io">newdakha</a> !</h1>
 
 <p align="center">
-  <a href="https://newdakha.github.io">
-    <img src="./seasonautumn.gif" alt="autumn">
-    <img src="./coffee2.gif" alt="coffee">
-    <img src="./flagcanadian.gif" alt="canada">
-  </a>
+  <a href="https://newdakha.github.io"><img src="./seasonautumn.gif" alt="autumn"></a>
+  <a href="https://newdakha.github.io"><img src="./coffee2.gif" alt="coffee"></a>
+  <a href="https://newdakha.github.io"><img src="./flagcanadian.gif" alt="canada"></a>
 </p>
 
 <h3 align="center">welcome to my profile :3</h3>
