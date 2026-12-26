@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://newdakha.github.io"><img src="./seasonautumn.gif" alt="autumn"></a>
-  <a href="https://newdakha.github.io"><img src="./flagcanadian.gif" alt="canada"></a>
+  <a href="https://newdakha.github.io"><img src="./flagcanadian.png" alt="canada"></a>
   <a href="https://newdakha.github.io"><img src="./coffee2.gif" alt="coffee"></a>
 </p>
 
