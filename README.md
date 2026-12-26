@@ -31,4 +31,4 @@
   <a href="mailto:newdakha@gmail.com">Mail Me &larr;</a>
   <a href="https://newdakha.github.io">! Portfolio Site !</a>
   <a href="https://discord.gg/9Ap242Z4UR">&rarr; Discord</a>
-</p>
+</p> 
