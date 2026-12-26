@@ -9,6 +9,8 @@
 <p align="center">
   <a href="https://newdakha.github.io">
     <img src="https://pixelsafari.neocities.org/misc/badge/coffee2.gif" alt="newdakha">
+    <img src="https://pixelsafari.neocities.org/misc/badge/aboutme.gif" alt="newdakha">
+
   </a>
 </p>
 
