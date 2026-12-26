@@ -24,7 +24,7 @@
 
 <p align="center">
   <strong>technologies</strong><br>
-  SQL · HTML · JavaScript · Node.js · Python
+  Python · SQL · Linux · Godot · JavaScript
 </p>
 
 <p align="center">
