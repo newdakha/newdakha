@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://newdakha.github.io"><img src="./seasonautumn.gif" alt="autumn"></a>
-  <a href="https://newdakha.github.io"><img src="./coffee2.gif" alt="coffee"></a>
   <a href="https://newdakha.github.io"><img src="./flagcanadian.gif" alt="canada"></a>
+  <a href="https://newdakha.github.io"><img src="./coffee2.gif" alt="coffee"></a>
 </p>
 
 <h3 align="center">welcome to my profile :3</h3>
