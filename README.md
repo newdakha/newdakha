@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://newdakha.github.io">
-    <img src="https://i.pinimg.com/736x/89/3b/90/893b90e6a9be9000854767e457fd6aa4.jpg" alt="Banner" width="50%">
+    <img src="./canada.jpg" alt="Banner" width="50%">
   </a>
 </p>
 
@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://newdakha.github.io">
-    <img src="https://pixelsafari.neocities.org/misc/badge/seasonautumn.gif" alt="newdakha">
-    <img src="https://pixelsafari.neocities.org/misc/badge/coffee2.gif" alt="coffee">
-    <img src="https://pixelsafari.neocities.org/misc/badge/flagcanadian.gif" alt="canada">
+    <img src="./seasonautumn.gif" alt="autumn">
+    <img src="./coffee2.gif" alt="coffee">
+    <img src="./flagcanadian.gif" alt="canada">
   </a>
 </p>
 
