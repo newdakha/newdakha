@@ -9,7 +9,9 @@
 <p align="center">
   <a href="https://newdakha.github.io">
     <img src="https://pixelsafari.neocities.org/misc/badge/seasonautumn.gif" alt="newdakha">
-    </a>
+    <img src="https://pixelsafari.neocities.org/misc/badge/coffee2.gif" alt="coffee">
+    <img src="https://pixelsafari.neocities.org/misc/badge/flagcanadian.gif" alt="canada">
+  </a>
 </p>
 
 <h3 align="center">welcome to my profile :3</h3>
