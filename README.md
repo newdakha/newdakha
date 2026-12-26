@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://newdakha.github.io">
-    <img src="https://pixelsafari.neocities.org/misc/minibutton/supernatural/demon/succubus.gif" alt="newdakha">
+    <img src="https://pixelsafari.neocities.org/blinkies/australia.gif" alt="newdakha">
     </a>
 </p>
 
